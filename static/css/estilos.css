@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Menú principal */
+.menu-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 220px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: normal;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-menu:hover {
+    transform: translateY(-4px);
+    opacity: 0.92;
+}
+
+.btn-ejercicio1 {
+    background-color: #b000b5;
+}
+
+.btn-ejercicio2 {
+    background-color: #8cc61a;
+}
+
+/* Tarjetas de formularios */
+.card-form {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-form h1 {
+    text-align: center;
+    font-size: 32px;
+    color: #2b2b2b;
+    margin-bottom: 28px;
+    font-weight: bold;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-group label {
+    display: block;
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #007bff;
+}
+
+.btn-submit-container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.btn-submit {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #0062cc;
+}
+
+/* Resultados y mensajes */
+.resultado {
+    margin-top: 25px;
+    text-align: left;
+    font-size: 16px;
+    color: #222222;
+    line-height: 1.8;
+}
+
+.mensaje-login {
+    margin-top: 22px;
+    text-align: left;
+    font-size: 17px;
+    color: #222222;
+}
+
+.volver-container {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.link-volver {
+    color: #555555;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.link-volver:hover {
+    text-decoration: underline;
+}
